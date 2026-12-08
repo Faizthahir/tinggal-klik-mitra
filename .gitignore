@@ -1,0 +1,16 @@
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+build/
+.env
+supabase.local.json
+*.iml
+.idea/
+.vscode/
+android/local.properties
+ios/Flutter/Secrets.xcconfig
+.env.*
+!.env.example
+supabase.*.local.json

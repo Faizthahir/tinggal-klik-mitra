@@ -1,0 +1,21 @@
+[functions.create-midtrans-payment]
+verify_jwt = true
+
+[functions.midtrans-webhook]
+verify_jwt = false
+
+[functions.send-push]
+verify_jwt = true
+
+[functions.delete-account]
+verify_jwt = true
+
+[functions.manage-user]
+verify_jwt = true
+
+[functions.verify-manual-payment]
+verify_jwt = true
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
